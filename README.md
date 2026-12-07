@@ -143,8 +143,8 @@ To change which card a page uses:
   node scripts/build-og-cards.js
   ```
 
-  Two styles: **cinematic** (a darkened band photo or wallpaper under the band's
-  hand-lettered title; the home card uses the "Wild Animal" wordmark, section
+  Two styles: **cinematic** (a darkened band photo or wallpaper under
+  Marie's hand-lettered title; the home card uses the "Wild Animal" wordmark, section
   pages their page heading plus a small signature) and **album** (the square
   cover floated on a blurred backdrop). German pages get the `-de` lettering
   variant. Record new cards in `assets/images/MANIFEST.md` and commit them.

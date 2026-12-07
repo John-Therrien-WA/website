@@ -150,6 +150,7 @@ merge.
 - Every `<img>` has explicit integer `width` and `height` (prevents CLS).
 - Every image is delivered via `<picture>` with a WebP `<source>` and a JPG or PNG fallback `<img>`, at multiple widths.
 - Self-host fonts. Never link the Google Fonts CDN (GDPR; the 2022 Munich ruling makes this concrete for a Berlin-based site).
+- Links that leave the site get no `target="_blank"`: `_includes/script.html` opens them in a new tab (`docs/js.md`).
 - No SPA frameworks (React, Vue, Svelte), no Tailwind, no Jekyll plugins, no build step for JS.
 - A layout, styling or imagery change is done only once the rendered page is checked:
   layout from PNG, content from DOM, position from rects (`docs/visual-checks.md`).
