@@ -11,4 +11,5 @@ exclude:
   - _originals
   - README.md
   - CLAUDE.md
+  - docs
   - Research
