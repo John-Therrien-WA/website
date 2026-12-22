@@ -1,0 +1,72 @@
+<!DOCTYPE html><html lang="en" data-depth="1" data-slug="glass-transition"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The glass transition · Residuals</title><meta name="description" content="A cooling liquid can slow down enormously and become a rigid glass while its molecules stay as disordered as before, and physicists do not agree on why."><script>
+      // Reader preferences: a global depth, plus an optional depth per topic.
+      // Held in localStorage; a link can carry them in its hash (#d=2;slug:3,slug:0).
+      (function () {
+        var KEY = 'atlas-prefs';
+        function read() {
+          try { return Object.assign({ g: 1, t: {} }, JSON.parse(localStorage.getItem(KEY) || '{}')); }
+          catch (e) { return { g: 1, t: {} }; }
+        }
+        function write(p) { try { localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) {} }
+        function encode(p) {
+          var parts = Object.keys(p.t).map(function (k) { return k + ':' + p.t[k]; });
+          return 'd=' + p.g + (parts.length ? ';' + parts.join(',') : '');
+        }
+        var prefs = read();
+        var m = /^#d=([123])(?:;(.*))?$/.exec(location.hash);
+        if (m) {
+          prefs = { g: +m[1], t: {} };
+          (m[2] || '').split(',').forEach(function (pair) {
+            var kv = pair.split(':');
+            if (kv[0] && /^[0-3]$/.test(kv[1])) prefs.t[kv[0]] = +kv[1];
+          });
+          write(prefs);
+        }
+        var root = document.documentElement;
+        var slug = root.dataset.slug;
+        function apply() {
+          var own = slug ? prefs.t[slug] : undefined;
+          root.dataset.depth = own > 0 ? own : prefs.g;
+        }
+        apply();
+        window.atlas = {
+          get: function () { return prefs; },
+          set: function (p) { prefs = p; write(p); apply(); document.dispatchEvent(new CustomEvent('atlas:prefs')); },
+          link: function () { return location.origin + location.pathname + '#' + encode(prefs); },
+        };
+      })();
+    </script><style>:root{color-scheme:light;--surface:#fcfcfb;--surface-2:#f3f2ef;--line:#dddcd6;--text:#0b0b0b;--text-2:#52514e;--text-3:#7b7a74;--accent:#2a78d6;--series-1:#2a78d6;--series-2:#eb6834;--series-3:#1baf7a;--band:#e6e5df;--font:system-ui, -apple-system, "Segoe UI", Roboto, sans-serif}@media (prefers-color-scheme:dark){:root{color-scheme:dark;--surface:#1a1a19;--surface-2:#242422;--line:#3b3b37;--text:#f0efec;--text-2:#c3c2b7;--text-3:#94938a;--accent:#6da7ec;--series-1:#3987e5;--series-2:#d95926;--series-3:#199e70;--band:#33332f}}*{box-sizing:border-box}body{background:var(--surface);color:var(--text);font:16px/1.55 var(--font);margin:0}a{color:var(--accent);text-underline-offset:2px}main{max-width:68rem;margin:0 auto;padding:1rem 16px 3rem}h1{text-wrap:balance;margin:.6rem 0 .4rem;font-size:1.9rem;line-height:1.15}h2{margin:2rem 0 .5rem;font-size:1.15rem}header.site{border-bottom:1px solid var(--line);flex-wrap:wrap;align-items:center;gap:.5rem 1.25rem;max-width:68rem;margin:0 auto;padding:.75rem 16px;display:flex}header.site .brand{color:var(--text);font-weight:700;text-decoration:none}header.site nav{flex:1;gap:1rem;font-size:.92rem;display:flex}footer.site{max-width:68rem;color:var(--text-2);border-top:1px solid var(--line);margin:0 auto;padding:1rem 16px 2rem;font-size:.85rem}fieldset.depth{border:0;align-items:center;gap:.25rem;margin:0;padding:0;font-size:.85rem;display:flex}fieldset.depth legend{float:left;color:var(--text-2);padding:0 .4rem 0 0}fieldset.depth label{cursor:pointer}fieldset.depth input{opacity:0;position:absolute}fieldset.depth span{border:1px solid var(--line);border-radius:999px;padding:.2rem .6rem;display:inline-block}fieldset.depth input:checked+span{background:var(--text);color:var(--surface);border-color:var(--text)}fieldset.depth input:focus-visible+span{outline:2px solid var(--accent);outline-offset:2px}.unv{border-bottom:1px dashed var(--text-3);color:var(--text-2)}.chip{border:1px solid var(--line);color:var(--text-2);white-space:nowrap;border-radius:999px;padding:.05rem .5rem;font-size:.78rem;display:inline-block}.muted{color:var(--text-2)}figure{margin:1.25rem 0}figcaption{color:var(--text-2);max-width:46rem;margin-top:.5rem;font-size:.9rem}html[data-depth="1"] [data-level="2"],html[data-depth="1"] [data-level="3"],html[data-depth="2"] [data-level="3"]{display:none}.prose [data-level]{max-width:46rem}.prose [data-level="2"],.prose [data-level="3"]{border-left:2px solid var(--line);margin-top:1.25rem;padding-left:1rem}.prose [data-level="2"]:before,.prose [data-level="3"]:before{letter-spacing:.06em;text-transform:uppercase;color:var(--text-3);font-size:.75rem;display:block}.prose [data-level="2"]:before{content:"Student"}.prose [data-level="3"]:before{content:"Researcher"}
+</style><link rel="stylesheet" href="/residuals/assets/site.ZW5gkis2.css"></head><body><header class="site"><a class="brand" href="/residuals/">Residuals</a><nav><a href="/residuals/">The board</a><a href="/residuals/about/">How to read it</a></nav><fieldset class="depth" data-depth-switch><legend>Depth</legend><label><input type="radio" name="depth" value="1"><span>Curious</span></label><label><input type="radio" name="depth" value="2"><span>Student</span></label><label><input type="radio" name="depth" value="3"><span>Researcher</span></label></fieldset></header><main><p class="crumbs muted" data-astro-cid-5cobu73f><a href="/residuals/" data-astro-cid-5cobu73f>The board</a> / Phenomenon without a theory / Condensed matter</p><h1 data-astro-cid-5cobu73f>The glass transition</h1><p class="summary" data-astro-cid-5cobu73f>A cooling liquid can slow down enormously and become a rigid glass while its molecules stay as disordered as before, and physicists do not agree on why.</p><p class="meta" data-astro-cid-5cobu73f><span class="chip" data-astro-cid-5cobu73f>Competing theories, none accepted</span><span class="chip" data-astro-cid-5cobu73f>○ Open</span></p><section class="clash" data-astro-cid-5cobu73f><h2 data-astro-cid-5cobu73f>What is seen, and what is missing</h2><ol data-astro-cid-5cobu73f><li data-astro-cid-5cobu73f>Observed: a liquid cooled below its freezing point without crystallising slows down by many powers of ten over a narrow range of temperature, with almost no visible change in how its molecules are arranged.</li><li data-astro-cid-5cobu73f>Expected source: statistical mechanics should say whether a distinct glass phase lies underneath, as it does for freezing and boiling.</li><li data-astro-cid-5cobu73f>Not delivered: there is no agreement on whether the slowdown reflects an underlying thermodynamic transition or is purely a matter of motion getting stuck, and no theory covers the whole temperature range.</li></ol></section><section class="prose" data-astro-cid-5cobu73f><div data-level="1">
+<p>Cool most liquids and at some point they freeze: the molecules snap into a regular pattern, a crystal. Cool a liquid fast enough and it can miss that chance. It grows thicker and thicker, like honey in a fridge, until it no longer flows at all. That is a glass.</p>
+<p>The odd part is that nothing seems to change inside. A snapshot of the molecules in a glass looks almost the same as a snapshot of the liquid: a jumble.</p>
+<p>So is glass a true state of matter, like ice? Or is it only a liquid moving too slowly for anyone to notice? After many decades of study, physicists still disagree.</p>
+</div>
+<div data-level="2">
+<p>The slowdown is extreme: relaxation times and viscosity grow by more than twelve orders of magnitude over a narrow range of temperature. In “fragile” liquids the growth is faster than the Arrhenius law, the usual rule for processes that must climb a fixed energy barrier. That suggests the barrier itself grows on cooling.</p>
+<p>The motion is also spatially heterogeneous. Some regions rearrange while their neighbours stay stuck.</p>
+<p>The central question is whether a thermodynamic transition to an “ideal glass” lies hidden below the temperatures that experiments can reach, or whether the slowdown is purely kinetic, with no special state underneath.</p>
+</div>
+<div data-level="3">
+<p>The main frameworks are random first-order transition (RFOT) theory, which is thermodynamic; dynamical facilitation and kinetically constrained models, which are kinetic; mode-coupling theory, which fails at low temperature; and elastic models.</p>
+<p>Bouchaud’s Solvay discussion paper says strong doubts have emerged about the thermodynamic picture, after findings that changing the kinetic rules changes the dynamics, and that more imagination is still needed. Biroli and Bouchaud hold that RFOT’s static predictions stand but that facilitation must be built in.</p>
+<p>The dispute is hard to settle because the evidence is limited by accessible time. The question is whether an apparent phase is a true phase or an extremely slow crossover, and the answer lies beyond what experiment or simulation can equilibrate.</p>
+<p>A 2026 preprint review still calls the slowdown one of the central unresolved problems of condensed matter physics.</p>
+</div>
+</section><section data-astro-cid-5cobu73f><h2 data-astro-cid-5cobu73f>Sources</h2><p class="notice" data-astro-cid-5cobu73f>4 of 4 sourced items on this page have not yet been checked against their primary sources. They are marked <span class="unv" data-astro-cid-5cobu73f>unverified</span>.</p><ul class="refs" data-astro-cid-5cobu73f><li data-astro-cid-5cobu73f><a href="https://arxiv.org/abs/2402.01883" data-astro-cid-5cobu73f>Bouchaud, discussion paper on the glass transition for the Solvay conference, arXiv 2402.01883</a><span class="unv" data-astro-cid-5cobu73f> unverified</span></li><li data-astro-cid-5cobu73f><a href="https://arxiv.org/abs/2208.05866" data-astro-cid-5cobu73f>Biroli and Bouchaud, on random first-order transition theory and facilitation, Comptes Rendus Physique 24, S1, 9, 2023</a><span class="unv" data-astro-cid-5cobu73f> unverified</span></li><li data-astro-cid-5cobu73f><a href="https://arxiv.org/abs/2603.05209" data-astro-cid-5cobu73f>Preprint review of the glassy slowdown, arXiv 2603.05209, 2026</a><span class="unv" data-astro-cid-5cobu73f> unverified</span></li><li data-astro-cid-5cobu73f><a href="https://arxiv.org/abs/1011.2578" data-astro-cid-5cobu73f>Berthier and Biroli, Reviews of Modern Physics 83, 587, 2011</a><span class="unv" data-astro-cid-5cobu73f> unverified</span></li></ul><p class="muted small" data-astro-cid-5cobu73f>Last reviewed 2026-11-21.</p></section></main><footer class="site"><p>A working draft. Items marked <span class="unv">unverified</span> have not yet been checked against their primary sources. Text and data CC BY 4.0. <a href="https://github.com/John-Therrien-WA/physics-residuals">Source and corrections on GitHub</a>. Your depth choice is remembered on this device. <a href="/residuals/legal/">Impressum and privacy</a>.</p></footer><script>
+      (function () {
+        var sw = document.querySelector('[data-depth-switch]');
+        var slug = document.documentElement.dataset.slug;
+        function sync() {
+          var d = document.documentElement.dataset.depth;
+          sw.querySelectorAll('input').forEach(function (i) { i.checked = i.value === d; });
+        }
+        sw.addEventListener('change', function (e) {
+          var p = window.atlas.get();
+          // On a topic page the switch sets that topic's depth; elsewhere, the global one.
+          if (slug) p.t[slug] = +e.target.value; else p.g = +e.target.value;
+          window.atlas.set(p);
+        });
+        document.addEventListener('atlas:prefs', sync);
+        sync();
+      })();
+    </script></body></html>

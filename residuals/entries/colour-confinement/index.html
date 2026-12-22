@@ -1,0 +1,73 @@
+<!DOCTYPE html><html lang="en" data-depth="1" data-slug="colour-confinement"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Colour confinement · Residuals</title><meta name="description" content="Quarks are never seen alone, and computer calculations reproduce that, but nobody has derived it from the equations of the accepted theory of the strong force."><script>
+      // Reader preferences: a global depth, plus an optional depth per topic.
+      // Held in localStorage; a link can carry them in its hash (#d=2;slug:3,slug:0).
+      (function () {
+        var KEY = 'atlas-prefs';
+        function read() {
+          try { return Object.assign({ g: 1, t: {} }, JSON.parse(localStorage.getItem(KEY) || '{}')); }
+          catch (e) { return { g: 1, t: {} }; }
+        }
+        function write(p) { try { localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) {} }
+        function encode(p) {
+          var parts = Object.keys(p.t).map(function (k) { return k + ':' + p.t[k]; });
+          return 'd=' + p.g + (parts.length ? ';' + parts.join(',') : '');
+        }
+        var prefs = read();
+        var m = /^#d=([123])(?:;(.*))?$/.exec(location.hash);
+        if (m) {
+          prefs = { g: +m[1], t: {} };
+          (m[2] || '').split(',').forEach(function (pair) {
+            var kv = pair.split(':');
+            if (kv[0] && /^[0-3]$/.test(kv[1])) prefs.t[kv[0]] = +kv[1];
+          });
+          write(prefs);
+        }
+        var root = document.documentElement;
+        var slug = root.dataset.slug;
+        function apply() {
+          var own = slug ? prefs.t[slug] : undefined;
+          root.dataset.depth = own > 0 ? own : prefs.g;
+        }
+        apply();
+        window.atlas = {
+          get: function () { return prefs; },
+          set: function (p) { prefs = p; write(p); apply(); document.dispatchEvent(new CustomEvent('atlas:prefs')); },
+          link: function () { return location.origin + location.pathname + '#' + encode(prefs); },
+        };
+      })();
+    </script><style>:root{color-scheme:light;--surface:#fcfcfb;--surface-2:#f3f2ef;--line:#dddcd6;--text:#0b0b0b;--text-2:#52514e;--text-3:#7b7a74;--accent:#2a78d6;--series-1:#2a78d6;--series-2:#eb6834;--series-3:#1baf7a;--band:#e6e5df;--font:system-ui, -apple-system, "Segoe UI", Roboto, sans-serif}@media (prefers-color-scheme:dark){:root{color-scheme:dark;--surface:#1a1a19;--surface-2:#242422;--line:#3b3b37;--text:#f0efec;--text-2:#c3c2b7;--text-3:#94938a;--accent:#6da7ec;--series-1:#3987e5;--series-2:#d95926;--series-3:#199e70;--band:#33332f}}*{box-sizing:border-box}body{background:var(--surface);color:var(--text);font:16px/1.55 var(--font);margin:0}a{color:var(--accent);text-underline-offset:2px}main{max-width:68rem;margin:0 auto;padding:1rem 16px 3rem}h1{text-wrap:balance;margin:.6rem 0 .4rem;font-size:1.9rem;line-height:1.15}h2{margin:2rem 0 .5rem;font-size:1.15rem}header.site{border-bottom:1px solid var(--line);flex-wrap:wrap;align-items:center;gap:.5rem 1.25rem;max-width:68rem;margin:0 auto;padding:.75rem 16px;display:flex}header.site .brand{color:var(--text);font-weight:700;text-decoration:none}header.site nav{flex:1;gap:1rem;font-size:.92rem;display:flex}footer.site{max-width:68rem;color:var(--text-2);border-top:1px solid var(--line);margin:0 auto;padding:1rem 16px 2rem;font-size:.85rem}fieldset.depth{border:0;align-items:center;gap:.25rem;margin:0;padding:0;font-size:.85rem;display:flex}fieldset.depth legend{float:left;color:var(--text-2);padding:0 .4rem 0 0}fieldset.depth label{cursor:pointer}fieldset.depth input{opacity:0;position:absolute}fieldset.depth span{border:1px solid var(--line);border-radius:999px;padding:.2rem .6rem;display:inline-block}fieldset.depth input:checked+span{background:var(--text);color:var(--surface);border-color:var(--text)}fieldset.depth input:focus-visible+span{outline:2px solid var(--accent);outline-offset:2px}.unv{border-bottom:1px dashed var(--text-3);color:var(--text-2)}.chip{border:1px solid var(--line);color:var(--text-2);white-space:nowrap;border-radius:999px;padding:.05rem .5rem;font-size:.78rem;display:inline-block}.muted{color:var(--text-2)}figure{margin:1.25rem 0}figcaption{color:var(--text-2);max-width:46rem;margin-top:.5rem;font-size:.9rem}html[data-depth="1"] [data-level="2"],html[data-depth="1"] [data-level="3"],html[data-depth="2"] [data-level="3"]{display:none}.prose [data-level]{max-width:46rem}.prose [data-level="2"],.prose [data-level="3"]{border-left:2px solid var(--line);margin-top:1.25rem;padding-left:1rem}.prose [data-level="2"]:before,.prose [data-level="3"]:before{letter-spacing:.06em;text-transform:uppercase;color:var(--text-3);font-size:.75rem;display:block}.prose [data-level="2"]:before{content:"Student"}.prose [data-level="3"]:before{content:"Researcher"}
+</style><link rel="stylesheet" href="/residuals/assets/site.ZW5gkis2.css"></head><body><header class="site"><a class="brand" href="/residuals/">Residuals</a><nav><a href="/residuals/">The board</a><a href="/residuals/about/">How to read it</a></nav><fieldset class="depth" data-depth-switch><legend>Depth</legend><label><input type="radio" name="depth" value="1"><span>Curious</span></label><label><input type="radio" name="depth" value="2"><span>Student</span></label><label><input type="radio" name="depth" value="3"><span>Researcher</span></label></fieldset></header><main><p class="crumbs muted" data-astro-cid-5cobu73f><a href="/residuals/" data-astro-cid-5cobu73f>The board</a> / Phenomenon without a theory / Quantum field theory</p><h1 data-astro-cid-5cobu73f>Colour confinement</h1><p class="summary" data-astro-cid-5cobu73f>Quarks are never seen alone, and computer calculations reproduce that, but nobody has derived it from the equations of the accepted theory of the strong force.</p><p class="meta" data-astro-cid-5cobu73f><span class="chip" data-astro-cid-5cobu73f>Theory exists, cannot be computed</span><span class="chip" data-astro-cid-5cobu73f>○ Open</span></p><section class="clash" data-astro-cid-5cobu73f><h2 data-astro-cid-5cobu73f>What is seen, and what is missing</h2><ol data-astro-cid-5cobu73f><li data-astro-cid-5cobu73f>Observed: no free quark or gluon has ever been detected, every particle built from them is neutral in colour charge, and lattice computations show a force between quarks that does not weaken with distance.</li><li data-astro-cid-5cobu73f>Expected source: quantum chromodynamics, the accepted theory of the strong interaction, should yield confinement directly from its equations.</li><li data-astro-cid-5cobu73f>Not delivered: there is no analytic derivation of confinement from the theory, and not even an agreed precise definition of it once quark pairs can form and break the connecting string.</li></ol></section><section class="prose" data-astro-cid-5cobu73f><div data-level="1">
+<p>Protons and neutrons, the particles in the core of every atom, are made of smaller particles called quarks. Quarks are held together by the strong force, which is carried by particles called gluons.</p>
+<p>Nobody has ever caught a quark alone. Smash protons together as hard as you like and you get more particles made of quarks, never a single free one. This is called confinement.</p>
+<p>Physicists have a well-tested theory of the strong force. Large computer calculations based on it show quarks staying locked up, just as experiments find. But nobody has shown with pen and paper why the theory’s equations force this to happen. The answer comes out of the computer without an explanation.</p>
+</div>
+<div data-level="2">
+<p>The theory is quantum chromodynamics (QCD). Quarks carry a kind of charge called colour, and only colour-neutral combinations, the hadrons, appear as free particles.</p>
+<p>At high energies the strong coupling is small and approximate methods work. At the low energies where hadrons form, the coupling is large and those methods fail.</p>
+<p>Lattice QCD replaces space and time with a grid and computes numerically. It finds that the potential energy between a static quark and antiquark rises linearly with their separation, as if a string of fixed tension joined them. Pulling them apart costs ever more energy.</p>
+<p>So confinement is observed, and it is computed. What is missing is a derivation from the QCD Lagrangian.</p>
+</div>
+<div data-level="3">
+<p>Even the definition is unsettled. With dynamical quarks the string breaks: stretched far enough, it is cheaper to create a quark-antiquark pair, so the linear potential flattens and cannot serve as the criterion. No precise definition that survives string breaking is agreed.</p>
+<p>The mathematical core is a Millennium Prize Problem: prove that quantum Yang-Mills theory exists in four dimensions and has a mass gap. That statement concerns the theory without quarks and is necessary background, not the whole of confinement.</p>
+<p>Numerical access is also partial. Lattice methods cannot be run at high baryon density because of the sign problem, so dense matter such as neutron-star interiors lies outside their reach.</p>
+<p>This entry was not researched against current literature. The claims come from background knowledge, and the status after 2024 is unconfirmed.</p>
+</div>
+</section><section data-level="2" data-astro-cid-5cobu73f><h2 data-astro-cid-5cobu73f>Also classified as</h2><ul data-astro-cid-5cobu73f><li data-astro-cid-5cobu73f><strong data-astro-cid-5cobu73f>Existence or rigor gap.</strong> The mathematical core is an unproved existence statement, the Yang-Mills existence and mass gap problem.</li></ul></section><section data-astro-cid-5cobu73f><h2 data-astro-cid-5cobu73f>Sources</h2><p class="notice" data-astro-cid-5cobu73f>2 of 2 sourced items on this page have not yet been checked against their primary sources. They are marked <span class="unv" data-astro-cid-5cobu73f>unverified</span>.</p><ul class="refs" data-astro-cid-5cobu73f><li data-astro-cid-5cobu73f>Greensite, An Introduction to the Confinement Problem, Lecture Notes in Physics 821, Springer, 2011, second edition 2020<span class="unv" data-astro-cid-5cobu73f> unverified</span></li><li data-astro-cid-5cobu73f>Jaffe and Witten, official description of the Yang-Mills existence and mass gap problem, Clay Mathematics Institute<span class="unv" data-astro-cid-5cobu73f> unverified</span></li></ul><p class="muted small" data-astro-cid-5cobu73f>Last reviewed 2026-11-21.</p></section></main><footer class="site"><p>A working draft. Items marked <span class="unv">unverified</span> have not yet been checked against their primary sources. Text and data CC BY 4.0. <a href="https://github.com/John-Therrien-WA/physics-residuals">Source and corrections on GitHub</a>. Your depth choice is remembered on this device. <a href="/residuals/legal/">Impressum and privacy</a>.</p></footer><script>
+      (function () {
+        var sw = document.querySelector('[data-depth-switch]');
+        var slug = document.documentElement.dataset.slug;
+        function sync() {
+          var d = document.documentElement.dataset.depth;
+          sw.querySelectorAll('input').forEach(function (i) { i.checked = i.value === d; });
+        }
+        sw.addEventListener('change', function (e) {
+          var p = window.atlas.get();
+          // On a topic page the switch sets that topic's depth; elsewhere, the global one.
+          if (slug) p.t[slug] = +e.target.value; else p.g = +e.target.value;
+          window.atlas.set(p);
+        });
+        document.addEventListener('atlas:prefs', sync);
+        sync();
+      })();
+    </script></body></html>

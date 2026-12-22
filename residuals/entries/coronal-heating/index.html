@@ -1,0 +1,71 @@
+<!DOCTYPE html><html lang="en" data-depth="1" data-slug="coronal-heating"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The coronal heating problem · Residuals</title><meta name="description" content="The Sun's thin outer atmosphere is hundreds of times hotter than the surface beneath it, and there are two competing explanations with no agreement on how they share the work."><script>
+      // Reader preferences: a global depth, plus an optional depth per topic.
+      // Held in localStorage; a link can carry them in its hash (#d=2;slug:3,slug:0).
+      (function () {
+        var KEY = 'atlas-prefs';
+        function read() {
+          try { return Object.assign({ g: 1, t: {} }, JSON.parse(localStorage.getItem(KEY) || '{}')); }
+          catch (e) { return { g: 1, t: {} }; }
+        }
+        function write(p) { try { localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) {} }
+        function encode(p) {
+          var parts = Object.keys(p.t).map(function (k) { return k + ':' + p.t[k]; });
+          return 'd=' + p.g + (parts.length ? ';' + parts.join(',') : '');
+        }
+        var prefs = read();
+        var m = /^#d=([123])(?:;(.*))?$/.exec(location.hash);
+        if (m) {
+          prefs = { g: +m[1], t: {} };
+          (m[2] || '').split(',').forEach(function (pair) {
+            var kv = pair.split(':');
+            if (kv[0] && /^[0-3]$/.test(kv[1])) prefs.t[kv[0]] = +kv[1];
+          });
+          write(prefs);
+        }
+        var root = document.documentElement;
+        var slug = root.dataset.slug;
+        function apply() {
+          var own = slug ? prefs.t[slug] : undefined;
+          root.dataset.depth = own > 0 ? own : prefs.g;
+        }
+        apply();
+        window.atlas = {
+          get: function () { return prefs; },
+          set: function (p) { prefs = p; write(p); apply(); document.dispatchEvent(new CustomEvent('atlas:prefs')); },
+          link: function () { return location.origin + location.pathname + '#' + encode(prefs); },
+        };
+      })();
+    </script><style>:root{color-scheme:light;--surface:#fcfcfb;--surface-2:#f3f2ef;--line:#dddcd6;--text:#0b0b0b;--text-2:#52514e;--text-3:#7b7a74;--accent:#2a78d6;--series-1:#2a78d6;--series-2:#eb6834;--series-3:#1baf7a;--band:#e6e5df;--font:system-ui, -apple-system, "Segoe UI", Roboto, sans-serif}@media (prefers-color-scheme:dark){:root{color-scheme:dark;--surface:#1a1a19;--surface-2:#242422;--line:#3b3b37;--text:#f0efec;--text-2:#c3c2b7;--text-3:#94938a;--accent:#6da7ec;--series-1:#3987e5;--series-2:#d95926;--series-3:#199e70;--band:#33332f}}*{box-sizing:border-box}body{background:var(--surface);color:var(--text);font:16px/1.55 var(--font);margin:0}a{color:var(--accent);text-underline-offset:2px}main{max-width:68rem;margin:0 auto;padding:1rem 16px 3rem}h1{text-wrap:balance;margin:.6rem 0 .4rem;font-size:1.9rem;line-height:1.15}h2{margin:2rem 0 .5rem;font-size:1.15rem}header.site{border-bottom:1px solid var(--line);flex-wrap:wrap;align-items:center;gap:.5rem 1.25rem;max-width:68rem;margin:0 auto;padding:.75rem 16px;display:flex}header.site .brand{color:var(--text);font-weight:700;text-decoration:none}header.site nav{flex:1;gap:1rem;font-size:.92rem;display:flex}footer.site{max-width:68rem;color:var(--text-2);border-top:1px solid var(--line);margin:0 auto;padding:1rem 16px 2rem;font-size:.85rem}fieldset.depth{border:0;align-items:center;gap:.25rem;margin:0;padding:0;font-size:.85rem;display:flex}fieldset.depth legend{float:left;color:var(--text-2);padding:0 .4rem 0 0}fieldset.depth label{cursor:pointer}fieldset.depth input{opacity:0;position:absolute}fieldset.depth span{border:1px solid var(--line);border-radius:999px;padding:.2rem .6rem;display:inline-block}fieldset.depth input:checked+span{background:var(--text);color:var(--surface);border-color:var(--text)}fieldset.depth input:focus-visible+span{outline:2px solid var(--accent);outline-offset:2px}.unv{border-bottom:1px dashed var(--text-3);color:var(--text-2)}.chip{border:1px solid var(--line);color:var(--text-2);white-space:nowrap;border-radius:999px;padding:.05rem .5rem;font-size:.78rem;display:inline-block}.muted{color:var(--text-2)}figure{margin:1.25rem 0}figcaption{color:var(--text-2);max-width:46rem;margin-top:.5rem;font-size:.9rem}html[data-depth="1"] [data-level="2"],html[data-depth="1"] [data-level="3"],html[data-depth="2"] [data-level="3"]{display:none}.prose [data-level]{max-width:46rem}.prose [data-level="2"],.prose [data-level="3"]{border-left:2px solid var(--line);margin-top:1.25rem;padding-left:1rem}.prose [data-level="2"]:before,.prose [data-level="3"]:before{letter-spacing:.06em;text-transform:uppercase;color:var(--text-3);font-size:.75rem;display:block}.prose [data-level="2"]:before{content:"Student"}.prose [data-level="3"]:before{content:"Researcher"}
+</style><link rel="stylesheet" href="/residuals/assets/site.ZW5gkis2.css"></head><body><header class="site"><a class="brand" href="/residuals/">Residuals</a><nav><a href="/residuals/">The board</a><a href="/residuals/about/">How to read it</a></nav><fieldset class="depth" data-depth-switch><legend>Depth</legend><label><input type="radio" name="depth" value="1"><span>Curious</span></label><label><input type="radio" name="depth" value="2"><span>Student</span></label><label><input type="radio" name="depth" value="3"><span>Researcher</span></label></fieldset></header><main><p class="crumbs muted" data-astro-cid-5cobu73f><a href="/residuals/" data-astro-cid-5cobu73f>The board</a> / Phenomenon without a theory / Astrophysics</p><h1 data-astro-cid-5cobu73f>The coronal heating problem</h1><p class="summary" data-astro-cid-5cobu73f>The Sun&#39;s thin outer atmosphere is hundreds of times hotter than the surface beneath it, and there are two competing explanations with no agreement on how they share the work.</p><p class="meta" data-astro-cid-5cobu73f><span class="chip" data-astro-cid-5cobu73f>Competing theories, none accepted</span><span class="chip" data-astro-cid-5cobu73f>○ Open</span></p><section class="clash" data-astro-cid-5cobu73f><h2 data-astro-cid-5cobu73f>What is seen, and what is missing</h2><ol data-astro-cid-5cobu73f><li data-astro-cid-5cobu73f>Observed: the Sun&#39;s outer atmosphere, the corona, is at millions of degrees above a visible surface of a few thousand degrees, and the solar wind is driven outward at high speed.</li><li data-astro-cid-5cobu73f>Expected source: the physics of magnetised gas should say how energy is carried up from the surface and turned into heat.</li><li data-astro-cid-5cobu73f>Not delivered: there are two candidate mechanisms, heating by waves and heating by many small magnetic reconnection events, and no agreed account of how much each contributes or how the energy is finally dissipated.</li></ol></section><section class="prose" data-astro-cid-5cobu73f><div data-level="1">
+<p>Walk away from a campfire and the air gets cooler. The Sun does the opposite. Its visible surface is a few thousand degrees. Above it lies a thin outer atmosphere called the corona, the pale halo seen during a total eclipse. The corona is at millions of degrees.</p>
+<p>Heat does not flow by itself from a cooler place to a hotter one, so something else must carry energy up and release it there. Everyone agrees the Sun’s magnetic field is involved.</p>
+<p>There are two main ideas. One says magnetic waves carry the energy up. The other says countless tiny magnetic explosions release it. Scientists do not agree on which matters more, or how the two combine.</p>
+</div>
+<div data-level="2">
+<p>In wave heating, motions at the surface shake the magnetic field lines and launch Alfvén waves, which travel along the field. The waves break down into turbulence and the turbulence dissipates as heat.</p>
+<p>In reconnection heating, proposed by Parker, the same surface motions braid and stress the field. Stressed field lines snap and rejoin in a swarm of small bursts called nanoflares, each releasing a little stored magnetic energy.</p>
+<p>Both processes are expected to occur. A Physics Today feature says some combination of the two will explain the heating, with the details of the combination not understood. The same physics has to account for the solar wind, the stream of gas the corona drives out into space.</p>
+</div>
+<div data-level="3">
+<p>This is a case of competing theories, not of no ideas. The open questions are the budget each mechanism supplies and the dissipation physics at small scales.</p>
+<p>Recent missions have narrowed the problem without closing it. Solar Orbiter’s extreme-ultraviolet imager found small brightenings nicknamed campfires. A single-author 2025 letter argues for still smaller picoflares as a missing contributor, which should be read as a proposal. Parker Solar Probe found magnetic switchbacks, sudden reversals of the field, to be common in the wind near the Sun. One analysis found them absent inside the corona, so they are not made there, though the process that forms them may still heat the corona and the wind.</p>
+<p>The latest sources found date from 2025, and no 2026 review was located. The reviews cited are older.</p>
+</div>
+</section><section data-astro-cid-5cobu73f><h2 data-astro-cid-5cobu73f>How it connects</h2><figure class="hood" data-astro-cid-ydgxdpze><svg viewBox="0 0 680 130" role="img" aria-label="Coronal heating and the 1 entries it is directly related to" data-astro-cid-ydgxdpze><line x1="340" y1="65" x2="100" y2="65" class="editorial" data-astro-cid-ydgxdpze></line><g class="node centre" data-astro-cid-ydgxdpze><rect x="260" y="33" width="160" height="64" rx="10" data-astro-cid-ydgxdpze></rect><text x="340" y="70" text-anchor="middle" data-astro-cid-ydgxdpze><tspan x="340" dy="0" data-astro-cid-ydgxdpze>Coronal heating</tspan></text></g><a href="/residuals/entries/turbulence/" class="node" data-astro-cid-ydgxdpze><rect x="14" y="29" width="172" height="72" rx="10" data-astro-cid-ydgxdpze></rect><text class="rel" x="100" y="47" text-anchor="middle" data-astro-cid-ydgxdpze>is affected by</text><text x="100" y="75" text-anchor="middle" data-astro-cid-ydgxdpze><tspan x="100" dy="0" data-astro-cid-ydgxdpze>Turbulence</tspan></text></a></svg><p class="key muted" data-astro-cid-ydgxdpze><svg width="34" height="8" aria-hidden="true" data-astro-cid-ydgxdpze><line x1="0" y1="4" x2="34" y2="4" class="literature" data-astro-cid-ydgxdpze></line></svg> link drawn by a cited source<svg width="34" height="8" aria-hidden="true" data-astro-cid-ydgxdpze><line x1="0" y1="4" x2="34" y2="4" class="editorial" data-astro-cid-ydgxdpze></line></svg> link drawn by this atlas</p></figure><ul class="links" data-astro-cid-5cobu73f><li data-astro-cid-5cobu73f><span class="muted" data-astro-cid-5cobu73f>is affected by</span> <a href="/residuals/entries/turbulence/" data-astro-cid-5cobu73f>Turbulence</a>: One of the two leading explanations of the hot corona relies on turbulence in magnetised gas, which inherits this gap.<span class="chip" data-astro-cid-5cobu73f>atlas link</span></li></ul></section><section data-astro-cid-5cobu73f><h2 data-astro-cid-5cobu73f>Sources</h2><p class="notice" data-astro-cid-5cobu73f>5 of 5 sourced items on this page have not yet been checked against their primary sources. They are marked <span class="unv" data-astro-cid-5cobu73f>unverified</span>.</p><ul class="refs" data-astro-cid-5cobu73f><li data-astro-cid-5cobu73f><a href="https://physicstoday.aip.org/features/unveiling-the-mystery-of-solar-coronal-heating" data-astro-cid-5cobu73f>Physics Today, Unveiling the mystery of solar coronal heating</a><span class="unv" data-astro-cid-5cobu73f> unverified</span></li><li data-astro-cid-5cobu73f><a href="https://arxiv.org/abs/2510.22822" data-astro-cid-5cobu73f>Single-author letter proposing picoflares as a missing contributor, arXiv 2510.22822, 2025</a><span class="unv" data-astro-cid-5cobu73f> unverified</span></li><li data-astro-cid-5cobu73f><a href="https://www.space.com/sun-parker-solar-probe-solar-heating-mystery" data-astro-cid-5cobu73f>Space.com, report on Parker Solar Probe switchbacks and the coronal heating mystery</a><span class="unv" data-astro-cid-5cobu73f> unverified</span></li><li data-astro-cid-5cobu73f><a href="https://arxiv.org/abs/astro-ph/0511841" data-astro-cid-5cobu73f>Klimchuk, On solving the coronal heating problem, Solar Physics 234, 41, 2006</a><span class="unv" data-astro-cid-5cobu73f> unverified</span></li><li data-astro-cid-5cobu73f>De Moortel and Browning, Philosophical Transactions of the Royal Society A 373, 20140269, 2015<span class="unv" data-astro-cid-5cobu73f> unverified</span></li></ul><p class="muted small" data-astro-cid-5cobu73f>Last reviewed 2026-11-21.</p></section></main><footer class="site"><p>A working draft. Items marked <span class="unv">unverified</span> have not yet been checked against their primary sources. Text and data CC BY 4.0. <a href="https://github.com/John-Therrien-WA/physics-residuals">Source and corrections on GitHub</a>. Your depth choice is remembered on this device. <a href="/residuals/legal/">Impressum and privacy</a>.</p></footer><script>
+      (function () {
+        var sw = document.querySelector('[data-depth-switch]');
+        var slug = document.documentElement.dataset.slug;
+        function sync() {
+          var d = document.documentElement.dataset.depth;
+          sw.querySelectorAll('input').forEach(function (i) { i.checked = i.value === d; });
+        }
+        sw.addEventListener('change', function (e) {
+          var p = window.atlas.get();
+          // On a topic page the switch sets that topic's depth; elsewhere, the global one.
+          if (slug) p.t[slug] = +e.target.value; else p.g = +e.target.value;
+          window.atlas.set(p);
+        });
+        document.addEventListener('atlas:prefs', sync);
+        sync();
+      })();
+    </script></body></html>
