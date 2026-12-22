@@ -1,5 +1,9 @@
 [
   {
+    "location": "/residuals/",
+    "tdm-reservation": 0
+  },
+  {
     "location": "/",
     "tdm-reservation": 1,
     "tdm-policy": "https://wildanimalmusic.com/ai-training.html"

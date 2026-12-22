@@ -7,6 +7,9 @@
 # bleibt nach § 44b Abs. 3 UrhG vorbehalten.
 # Policy: https://wildanimalmusic.com/ai-training.html
 #
+# Exception: the physics atlas under /residuals/ is CC BY 4.0. Training AI models
+# on it is allowed.
+#
 # Search engines, link previews and assistants fetching a page because a person
 # asked for it are welcome.
 
@@ -44,4 +47,5 @@ User-agent: img2dataset
 User-agent: LAIONDownloader
 User-agent: laion-huggingface-processor
 Content-Signal: search=yes, ai-train=no
+Allow: /residuals/
 Disallow: /
