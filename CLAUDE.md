@@ -74,6 +74,7 @@ lyrics/, musings/          EN lyric/essay pages; bodies live in _includes/conten
 _includes/content/         Shared lyric/essay bodies, included by the EN and de/ wrappers alike
 de/                        German site: lyric/musing wrappers + standalone twins of every other page
 residuals/                 The physics atlas Residuals, served at /residuals/: built output, linked from no menu
+phenomena/                 The catalogue Phenomena, served at /phenomena/: built output, linked from no menu
 styles/main.css            Design system; :root token block at top, then page styles
 assets/images/             Generated responsive variants; do not hand-edit
 _originals/                Source images, committed; never linked from HTML
@@ -175,6 +176,7 @@ merge.
 - `_site/`: Jekyll build output.
 - `.jekyll-cache/`: local cache.
 - `residuals/`: built from the repo `physics-residuals`, whose README holds the publish step. A build empties the folder first.
+- `phenomena/`: built from the private repo `phenomena` by its `cases/build.py --public`; edit the pages there. A build replaces the folder's pages.
 - Files in `assets/images/` directly: they regenerate from `_originals/`.
 - `Research/`: reference material, excluded from build.
 

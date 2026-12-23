@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maria and the shoe on the ledge</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#161118);--ink:light-dark(#231a27,#ece5ee);--dim:light-dark(#66596b,#b0a3b5);--line:light-dark(#ddd3e0,#3b2f40);--tint:light-dark(#f5f0f6,#211925);--plum:light-dark(#4a1f4f,#2c1330);--accent:light-dark(#8a2467,#f09ccf);--on:light-dark(#ffffff,#23101f);--panel:var(--bg);--book:"Iowan Old Style","Palatino Nova",Palatino,"Book Antiqua",Charter,Georgia,serif;--plain:system-ui,-apple-system,"Segoe UI",sans-serif;--column:590px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.6 var(--book);overflow-wrap:break-word}
+h1,h2,h3,p,ul,ol,blockquote,fieldset{margin:0;padding:0}
+[hidden]{display:none!important}
+button,textarea{font:16px/1.4 var(--plain);color:inherit}
+button{min-height:44px;padding:8px 16px;border:1px solid var(--line);border-radius:6px;background:var(--bg);cursor:pointer}
+button:hover{border-color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+textarea{display:block;width:100%;min-height:88px;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);resize:vertical;field-sizing:content}
+.main-btn,button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--on)}
+.small{font:14px/1.5 var(--plain);color:var(--dim)}
+
+.mast{background:var(--plum);color:#fff;padding:clamp(40px,8vw,88px) 0 clamp(28px,4vw,44px)}
+.mast>*,main,.review,footer{width:min(var(--column),100% - 40px);margin-inline:auto}
+h1{font-size:clamp(34px,5.4vw,52px);line-height:1.08;font-weight:600;text-wrap:balance}
+.facts{margin-top:20px;font:15px/1.55 var(--plain);color:rgba(255,255,255,.8)}
+.facts span{display:block}
+
+main{padding-top:clamp(28px,4vw,44px)}
+.lead{font-size:23px;line-height:1.5;text-wrap:pretty}
+main p,main li{hanging-punctuation:first}
+p+p{margin-top:.85em}
+section{padding-top:56px}
+h2{font-size:28px;line-height:1.2;font-weight:600;text-wrap:balance;margin-bottom:.55em}
+h3{font-size:20px;line-height:1.3;font-weight:600;margin:1.4em 0 .4em}
+.lines span{display:block}
+.lines span+span{margin-top:.3em;padding-left:1.25em}
+.lines+.lines{margin-top:1.5em}
+blockquote{margin:1.3em 0;padding-left:1.25em;font-size:21px;line-height:1.5;font-style:italic}
+blockquote em{font-style:normal}
+ul,ol{padding-left:1.25em;margin:.85em 0}
+li+li{margin-top:.45em}
+li::marker{color:var(--dim)}
+ol li::marker{font-variant-numeric:lining-nums}
+table{width:100%;border-collapse:collapse;margin:1.3em 0;font:16px/1.45 var(--plain)}
+th{font-size:14px;font-weight:600;color:var(--dim);text-align:left;vertical-align:bottom;padding:0 16px 8px 0}
+td{vertical-align:top;padding:11px 16px 11px 0;border-top:1px solid var(--line)}
+th:last-child,td:last-child{padding-right:0}
+tbody tr:last-child td{border-bottom:1px solid var(--line)}
+#s-sources{font-size:17px}
+
+a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
+.mast a{color:inherit}.back{font:15px/1.4 var(--plain);margin-bottom:28px}
+.list{list-style:none;padding:0}.list li+li{margin-top:1.1em}.list a{display:block;font-size:21px;line-height:1.35}.list span{display:block;font-size:17px;color:var(--dim)}
+footer{display:block;margin-top:72px;border-top:1px solid var(--line);padding:24px 0 72px}
+@media(max-width:600px){
+body{font-size:18px}.lead{font-size:21px}blockquote{font-size:20px}h2{font-size:26px}section{padding-top:44px}
+#rates{grid-template-columns:repeat(5,minmax(0,1fr))}
+table,tbody,tr,td{display:block}
+thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+tr{border-top:1px solid var(--line);padding:12px 0}
+tbody tr:last-child{border-bottom:1px solid var(--line)}
+td,tbody tr:last-child td{border:0;padding:0}
+td+td{margin-top:6px}
+td{display:grid;grid-template-columns:132px minmax(0,1fr);gap:0 10px}
+td::before{content:attr(data-label);font-size:14px;line-height:23px;color:var(--dim)}
+td span:empty{display:none}
+}
+</style>
+</head>
+<body>
+<header class="mast" id="top">
+<p class="back"><a href="index.html">Phenomena</a></p>  <h1>Maria and the shoe on the ledge</h1>
+  <p class="facts"><span>Harborview Medical Center, Seattle</span> <span>Spring 1977, in April by the critics’ account</span> <span>First record: Kimberly Clark, in Greyson and Flynn (eds.), The Near-Death Experience (1984), pp. 242-243</span></p>
+</header>
+<main id="case">
+<p class="lead">Maria, a migrant worker visiting friends in Seattle, is in hospital after a heart attack. Her heart stops, and she is brought back quickly. Later that day she tells the social worker, Kimberly Clark, that she watched from the ceiling as they worked on her. Then she was outside, over the emergency driveway, and then up beside a third-floor ledge, close to a tennis shoe. She asks Clark to look for it. Clark goes from room to room, presses her face to the windows, and finds a tennis shoe on such a ledge. She brings it to Maria.</p>
+<section id="s-what-it-was-like"><h2>What it was like</h2>
+<p>Maria was looking down at her own body: “The strangest thing happened when the doctors and nurses were working on me” (p. 242). No pain or fear is told. Something over the driveway drew her, and it was as if she had “thought herself” there: in that instant she was there. Then an object higher up drew her, and she was “eyeball to shoelace” with a shoe (p. 243).</p>
+<p>It was seeing, close and plain, of an ordinary thing. By Clark’s later book the shoe was a man’s, dark blue, scuffed at the little toe, its lace caught under the heel.</p>
+<p>Afterwards Maria, usually calm, was agitated. She needed someone else to know that the shoe was really there.</p>
+</section>
+<section id="s-how-it-seems-to-work"><h2>How it seems to work</h2>
+<p><strong>What moved her.</strong> Interest. Each step begins with something that catches her attention, and no journey between is told.</p>
+<p><strong>What passed.</strong> A view, with a place and a side. By the book she could not say what the inside of the shoe looked like. She had been level with it, on the side facing away from the building (p. 13). Clark, at the window, saw the top and the inside, but not the worn toe.</p>
+<p><strong>What set it off.</strong> A stopped heart, by her own word.</p>
+<p>Three readings fit:</p>
+<ul><li><strong>She was out there.</strong> Clark’s reading: whatever sees in Maria had left the bed and hung before the ledge. It covers the side she saw and the side she missed. It asks how one sees without eyes, and why such seeing should still be blocked by the edge of a shoe.</li><li><strong>She knew without going</strong> (ours). The knowledge came to her in the bed, and her mind made a flight of it. It cannot have come from Clark, who by her own account did not know of the shoe. It asks why bare knowledge should keep to one side.</li><li><strong>She had heard of it.</strong> Three critics suggest that someone near her spoke of the shoe, and that she forgot hearing it. In 1994 a shoe put on such a ledge was easily seen from the ground and the room. It asks for talk that included toe and lace, and nobody is known to have noticed the shoe.</li></ul>
+</section>
+<section id="s-kin"><h2>Kin</h2>
+<ul><li><strong>The red shoe in Hartford.</strong> A revived patient tells a nurse of rising through the floors to above the roof and seeing a red shoe there. A doubting doctor is later seen with one (Ring and Lawrence, 1993, pp. 226-227). Again a stray object, noticed in passing.</li><li><strong>The lost library book.</strong> As a teenager Talbot floats out of his sleeping body and comes across a neighbour’s lost book. It is there, but the lettering he saw as green is black (pp. 231, 236). The same chance find, with a detail wrong and no danger to life.</li></ul>
+</section>
+<section id="s-how-well-it-stands"><h2>How well it stands</h2>
+<p>Clark made the search herself and has told it under her own name since 1984. Her book adds that a nurse and many staff saw the shoe; none is known to have spoken in print. Maria left no statement, and no note of that day is known.</p>
+<p>The main gap is one of order. In 1984 toe and lace come only after the find, without saying when Maria told them. The later book puts them before the search. Clark had herself “died” seven years earlier, and says the shoe validated that for her.</p>
+</section>
+<section id="s-sources"><h2>Sources</h2>
+<ul><li>Kimberly Clark, in Greyson and Flynn (eds.), <em>The Near-Death Experience</em> (1984), pp. 242-243.</li><li>Kimberly Clark Sharp, <em>After the Light</em> (paperback of 1996), pp. 6-15; <em>Journal of Near-Death Studies</em> 25 (2007), pp. 245-250.</li><li>Ebbern, Mulligan and Beyerstein, <em>Skeptical Inquirer</em> 20, no. 4 (1996), pp. 27-33.</li><li>Ring and Lawrence, <em>Journal of Near-Death Studies</em> 11 (1993), pp. 225-227.</li><li>Talbot, <em>The Holographic Universe</em> (1991), pp. 231-232, puts toe and lace before the search, which his source leaves open.</li></ul>
+</section>
+</main>
+<footer class="small"><p>An idea marked “(ours)” comes from this catalogue, not from its sources.</p><p>A working draft. <a href="../impressum.html">Impressum</a> and <a href="../datenschutz.html">privacy notice</a> (in German). Corrections are welcome through the <a href="../contact.html">contact form</a>.</p></footer>
+</body>
+</html>

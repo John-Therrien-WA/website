@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The black iron triangle</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#161118);--ink:light-dark(#231a27,#ece5ee);--dim:light-dark(#66596b,#b0a3b5);--line:light-dark(#ddd3e0,#3b2f40);--tint:light-dark(#f5f0f6,#211925);--plum:light-dark(#4a1f4f,#2c1330);--accent:light-dark(#8a2467,#f09ccf);--on:light-dark(#ffffff,#23101f);--panel:var(--bg);--book:"Iowan Old Style","Palatino Nova",Palatino,"Book Antiqua",Charter,Georgia,serif;--plain:system-ui,-apple-system,"Segoe UI",sans-serif;--column:590px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.6 var(--book);overflow-wrap:break-word}
+h1,h2,h3,p,ul,ol,blockquote,fieldset{margin:0;padding:0}
+[hidden]{display:none!important}
+button,textarea{font:16px/1.4 var(--plain);color:inherit}
+button{min-height:44px;padding:8px 16px;border:1px solid var(--line);border-radius:6px;background:var(--bg);cursor:pointer}
+button:hover{border-color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+textarea{display:block;width:100%;min-height:88px;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);resize:vertical;field-sizing:content}
+.main-btn,button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--on)}
+.small{font:14px/1.5 var(--plain);color:var(--dim)}
+
+.mast{background:var(--plum);color:#fff;padding:clamp(40px,8vw,88px) 0 clamp(28px,4vw,44px)}
+.mast>*,main,.review,footer{width:min(var(--column),100% - 40px);margin-inline:auto}
+h1{font-size:clamp(34px,5.4vw,52px);line-height:1.08;font-weight:600;text-wrap:balance}
+.facts{margin-top:20px;font:15px/1.55 var(--plain);color:rgba(255,255,255,.8)}
+.facts span{display:block}
+
+main{padding-top:clamp(28px,4vw,44px)}
+.lead{font-size:23px;line-height:1.5;text-wrap:pretty}
+main p,main li{hanging-punctuation:first}
+p+p{margin-top:.85em}
+section{padding-top:56px}
+h2{font-size:28px;line-height:1.2;font-weight:600;text-wrap:balance;margin-bottom:.55em}
+h3{font-size:20px;line-height:1.3;font-weight:600;margin:1.4em 0 .4em}
+.lines span{display:block}
+.lines span+span{margin-top:.3em;padding-left:1.25em}
+.lines+.lines{margin-top:1.5em}
+blockquote{margin:1.3em 0;padding-left:1.25em;font-size:21px;line-height:1.5;font-style:italic}
+blockquote em{font-style:normal}
+ul,ol{padding-left:1.25em;margin:.85em 0}
+li+li{margin-top:.45em}
+li::marker{color:var(--dim)}
+ol li::marker{font-variant-numeric:lining-nums}
+table{width:100%;border-collapse:collapse;margin:1.3em 0;font:16px/1.45 var(--plain)}
+th{font-size:14px;font-weight:600;color:var(--dim);text-align:left;vertical-align:bottom;padding:0 16px 8px 0}
+td{vertical-align:top;padding:11px 16px 11px 0;border-top:1px solid var(--line)}
+th:last-child,td:last-child{padding-right:0}
+tbody tr:last-child td{border-bottom:1px solid var(--line)}
+#s-sources{font-size:17px}
+
+a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
+.mast a{color:inherit}.back{font:15px/1.4 var(--plain);margin-bottom:28px}
+.list{list-style:none;padding:0}.list li+li{margin-top:1.1em}.list a{display:block;font-size:21px;line-height:1.35}.list span{display:block;font-size:17px;color:var(--dim)}
+footer{display:block;margin-top:72px;border-top:1px solid var(--line);padding:24px 0 72px}
+@media(max-width:600px){
+body{font-size:18px}.lead{font-size:21px}blockquote{font-size:20px}h2{font-size:26px}section{padding-top:44px}
+#rates{grid-template-columns:repeat(5,minmax(0,1fr))}
+table,tbody,tr,td{display:block}
+thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+tr{border-top:1px solid var(--line);padding:12px 0}
+tbody tr:last-child{border-bottom:1px solid var(--line)}
+td,tbody tr:last-child td{border:0;padding:0}
+td+td{margin-top:6px}
+td{display:grid;grid-template-columns:132px minmax(0,1fr);gap:0 10px}
+td::before{content:attr(data-label);font-size:14px;line-height:23px;color:var(--dim)}
+td span:empty{display:none}
+}
+</style>
+</head>
+<body>
+<header class="mast" id="top">
+<p class="back"><a href="index.html">Phenomena</a></p>  <h1>The black iron triangle</h1>
+  <p class="facts"><span>Stanford Research Institute, Menlo Park, California; a small park 4.6 km away</span> <span>Undated, 1975, after the spring</span> <span>First record: H. E. Puthoff and R. Targ, Proceedings of the IEEE 64 (March 1976), pp. 347-349</span></p>
+</header>
+<main id="case">
+<p class="lead">Hella Hammid, a photographer, sits in a laboratory and describes the place where the physicist Hal Puthoff will soon be. He is out driving with ten sealed envelopes and does not know it yet. Again and again she returns to a black iron triangle he has walked into, and a squeak. By the timetable she stops at 10.25. At 10.30 he draws a random digit in the moving car, counts down to an envelope and goes where it sends him: to a children’s swing of black metal, which squeaks.</p>
+<section id="s-what-it-was-like"><h2>What it was like</h2>
+<p>She spoke onto tape and drew, with two experimenters beside her who did not know the places. No trance is mentioned. On the first day she had asked how to see a place not yet chosen, and was told to relax and “just describe whatever you see or experience” (<em>Mind-Reach</em>, p. 112).</p>
+<p>What came was a shape with a man in it, a “black iron triangle”, “bigger than a man”, that he “had somehow walked into or was standing on” (1976, p. 348). With it came a sound: “squeak, squeak, about once a second”. In the words printed she never says swing. How it felt is not told.</p>
+</section>
+<section id="s-how-it-seems-to-work"><h2>How it seems to work</h2>
+<p><strong>What passed.</strong> Shape, colour, material, size, sound and beat, but not the name or the use. The authors found this in most of what their viewers got right.</p>
+<p><strong>What it could not do.</strong> Moving objects “often are unseen” (1976, p. 346); even trains passing close to a traveller went unmentioned. Here too no swinging is reported. The motion may have come through as rhythm, to the ear alone (ours).</p>
+<p><strong>What it followed.</strong> The visit, not only the place: he was still on the road, and she had him in the frame.</p>
+<p><strong>What it needed.</strong> Holding back from naming. Another time she rightly felt a building as solemn and guessed a library; it was a church (1976, p. 345).</p>
+<p>Four readings fit:</p>
+<ul><li><strong>She saw ahead.</strong> Physics, the authors hold, does not forbid news from the future. This covers the man in the frame and the squeak. But if she reached her own later knowledge, why no “swing” (ours)?</li><li><strong>The draw came to her.</strong> To calm her, they said it was “up to Hal and his random number generator to arrive at a location which will match your description” (p. 112). Taken literally, her picture tipped the digit (ours). But a fitting place had to be among the ten, and an address does not squeak.</li><li><strong>The two belong together without a cause.</strong> The authors point to Jung and Pauli: picture and draw meet, and nothing travels. But this came on request.</li><li><strong>The fit was found afterwards.</strong> A triangle and a squeak suit many things, and those who chose the printed words knew the answer (ours). The judges’ matches, below, strain this.</li></ul>
+</section>
+<section id="s-kin"><h2>Kin</h2>
+<ul><li><strong>The red schoolhouse.</strong> In her first practice she saw a little red house that “feels fake, like a movie set” (<em>Mind-Reach</em>, pp. 74-75). It was a model on a miniature golf course: form and feel again, not the name.</li><li><strong>The hospital corridor.</strong> A sleeper dreams of a patient who gets “as far as the archway”; the next day a random draw picks Van Gogh’s painting of one (Talbot, p. 206). The picture comes before the draw.</li></ul>
+</section>
+<section id="s-how-well-it-stands"><h2>How well it stands</h2>
+<p>This was the third of four such trials. Three scientists of the institute visited the places and each matched all four transcripts correctly. A guesser does that once in 24 tries (the authors’ 0.042); but all three judged the same transcripts. Only the authors tell of it. The transcript, any drawing and their observer’s notes are not printed; the clock times are a plan, not a log. David Marks found dates and other clues in transcripts of her earlier, ordinary trials, but does not discuss these.</p>
+</section>
+<section id="s-sources"><h2>Sources</h2>
+<ul><li>Puthoff and Targ 1976, pp. 345-349.</li><li>Targ and Puthoff, <em>Mind-Reach</em> (1977; read in the 2005 edition), pp. 73-79, 100-105, 108-119, 122-123.</li><li>D. Marks, <em>Skeptical Inquirer</em>, Summer 1982, pp. 21-25.</li><li>Talbot, <em>The Holographic Universe</em> (1991), pp. 206-207, adds that Puthoff sat down and swung; the authors print only a photograph of someone on the swing.</li></ul>
+</section>
+</main>
+<footer class="small"><p>An idea marked “(ours)” comes from this catalogue, not from its sources.</p><p>A working draft. <a href="../impressum.html">Impressum</a> and <a href="../datenschutz.html">privacy notice</a> (in German). Corrections are welcome through the <a href="../contact.html">contact form</a>.</p></footer>
+</body>
+</html>

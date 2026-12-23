@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phenomena</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#161118);--ink:light-dark(#231a27,#ece5ee);--dim:light-dark(#66596b,#b0a3b5);--line:light-dark(#ddd3e0,#3b2f40);--tint:light-dark(#f5f0f6,#211925);--plum:light-dark(#4a1f4f,#2c1330);--accent:light-dark(#8a2467,#f09ccf);--on:light-dark(#ffffff,#23101f);--panel:var(--bg);--book:"Iowan Old Style","Palatino Nova",Palatino,"Book Antiqua",Charter,Georgia,serif;--plain:system-ui,-apple-system,"Segoe UI",sans-serif;--column:590px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.6 var(--book);overflow-wrap:break-word}
+h1,h2,h3,p,ul,ol,blockquote,fieldset{margin:0;padding:0}
+[hidden]{display:none!important}
+button,textarea{font:16px/1.4 var(--plain);color:inherit}
+button{min-height:44px;padding:8px 16px;border:1px solid var(--line);border-radius:6px;background:var(--bg);cursor:pointer}
+button:hover{border-color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+textarea{display:block;width:100%;min-height:88px;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);resize:vertical;field-sizing:content}
+.main-btn,button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--on)}
+.small{font:14px/1.5 var(--plain);color:var(--dim)}
+
+.mast{background:var(--plum);color:#fff;padding:clamp(40px,8vw,88px) 0 clamp(28px,4vw,44px)}
+.mast>*,main,.review,footer{width:min(var(--column),100% - 40px);margin-inline:auto}
+h1{font-size:clamp(34px,5.4vw,52px);line-height:1.08;font-weight:600;text-wrap:balance}
+.facts{margin-top:20px;font:15px/1.55 var(--plain);color:rgba(255,255,255,.8)}
+.facts span{display:block}
+
+main{padding-top:clamp(28px,4vw,44px)}
+.lead{font-size:23px;line-height:1.5;text-wrap:pretty}
+main p,main li{hanging-punctuation:first}
+p+p{margin-top:.85em}
+section{padding-top:56px}
+h2{font-size:28px;line-height:1.2;font-weight:600;text-wrap:balance;margin-bottom:.55em}
+h3{font-size:20px;line-height:1.3;font-weight:600;margin:1.4em 0 .4em}
+.lines span{display:block}
+.lines span+span{margin-top:.3em;padding-left:1.25em}
+.lines+.lines{margin-top:1.5em}
+blockquote{margin:1.3em 0;padding-left:1.25em;font-size:21px;line-height:1.5;font-style:italic}
+blockquote em{font-style:normal}
+ul,ol{padding-left:1.25em;margin:.85em 0}
+li+li{margin-top:.45em}
+li::marker{color:var(--dim)}
+ol li::marker{font-variant-numeric:lining-nums}
+table{width:100%;border-collapse:collapse;margin:1.3em 0;font:16px/1.45 var(--plain)}
+th{font-size:14px;font-weight:600;color:var(--dim);text-align:left;vertical-align:bottom;padding:0 16px 8px 0}
+td{vertical-align:top;padding:11px 16px 11px 0;border-top:1px solid var(--line)}
+th:last-child,td:last-child{padding-right:0}
+tbody tr:last-child td{border-bottom:1px solid var(--line)}
+#s-sources{font-size:17px}
+
+a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
+.mast a{color:inherit}.back{font:15px/1.4 var(--plain);margin-bottom:28px}
+.list{list-style:none;padding:0}.list li+li{margin-top:1.1em}.list a{display:block;font-size:21px;line-height:1.35}.list span{display:block;font-size:17px;color:var(--dim)}
+footer{display:block;margin-top:72px;border-top:1px solid var(--line);padding:24px 0 72px}
+@media(max-width:600px){
+body{font-size:18px}.lead{font-size:21px}blockquote{font-size:20px}h2{font-size:26px}section{padding-top:44px}
+#rates{grid-template-columns:repeat(5,minmax(0,1fr))}
+table,tbody,tr,td{display:block}
+thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+tr{border-top:1px solid var(--line);padding:12px 0}
+tbody tr:last-child{border-bottom:1px solid var(--line)}
+td,tbody tr:last-child td{border:0;padding:0}
+td+td{margin-top:6px}
+td{display:grid;grid-template-columns:132px minmax(0,1fr);gap:0 10px}
+td::before{content:attr(data-label);font-size:14px;line-height:23px;color:var(--dim)}
+td span:empty{display:none}
+}
+</style>
+</head>
+<body>
+<header class="mast" id="top">
+  <h1>Phenomena</h1>
+  <p class="facts"><span>A catalogue of experiences that science does not explain well</span></p>
+</header>
+<main id="case">
+<p class="lead">People tell of things that current science does not explain well: a dream that fits a picture in another room, a stranger’s telephone number given by the dead, a battle heard nine years late.</p>
+<p>These pages take such stories as they are told, for the sake of argument, and ask two things. What was it like? And how would it work? Each page then says how well the story stands: who was there, what was written down and when, and what is missing.</p>
+<p>There is no verdict here. Several readings stand side by side, ordinary and extraordinary, each with what it covers and what it leaves open. An idea marked “(ours)” comes from this catalogue and not from a source. The sources stand at the foot of each page.</p>
+<section id="know"><h2>Knowing across a gap</h2>
+<p>Another mind, a distant or hidden thing, the past, the future.</p>
+<ul class="list"><li><a href="erwin-paris-dream.html">The French Quarter dreams</a><span>A sleeper dreams of old France while another man looks at a painting of Paris</span></li><li><a href="hammid-swing.html">The black iron triangle</a><span>A woman describes a squeaking black triangle before anyone has chosen the swing</span></li><li><a href="karagulla-chair-seven.html">The patient in chair seven</a><span>A seer describes a stranger’s missing gland across a waiting room</span></li><li><a href="puys-raid-sounds.html">The sounds of a raid at Puys</a><span>Two women hear a battle on a beach nine years after it was fought</span></li></ul>
+</section>
+<section id="go"><h2>Going elsewhere</h2>
+<p>Someone leaves the body, or finds themselves in another place.</p>
+<ul class="list"><li><a href="clark-maria-shoe.html">Maria and the shoe on the ledge</a><span>A revived heart patient tells of a shoe on a ledge, and it is found there</span></li></ul>
+</section>
+<section id="met"><h2>Meeting someone</h2>
+<p>The dead, beings, figures of light.</p>
+<ul class="list"><li><a href="grof-ladislav-message.html">The message from Ladislav</a><span>A patient under LSD is given a telephone number and a message from a dead son</span></li><li><a href="hill-encounter.html">The eyes on the road at Indian Head</a><span>Two people on a night road are drawn, calmed and made to forget by beings</span></li><li><a href="phantom-carriage.html">The carriage on the lawn</a><span>A family sees a carriage drive over the lawn at midnight and leave no track</span></li><li><a href="zeitoun-lights.html">The lights and the figure on the church at Zeitoun</a><span>A figure of light on a church in Cairo, many nights from April 1968</span></li></ul>
+</section>
+<section id="body"><h2>What a body can do</h2>
+<p>It heals, is not harmed, lives without food.</p>
+<ul class="list"><li><a href="dajo-zurich-hospital.html">The man run through with a foil</a><span>A man is run through with a foil before doctors, walks to the X-ray room, and does not bleed</span></li><li><a href="micheli-lourdes-hip.html">The soldier whose hip grew back</a><span>A soldier’s pelvis, eaten away by a tumour, grows back after a bath at Lourdes</span></li><li><a href="neumann-watched-fast.html">The watched fast of Therese Neumann</a><span>Four sisters watch a woman who is said not to eat, two weeks in July 1927</span></li></ul>
+</section>
+<section id="matter"><h2>Things that move or appear</h2>
+<p>Things outside the body seem to follow a mind.</p>
+<ul class="list"><li><a href="haraldsson-double-rudraksha.html">The double rudraksha</a><span>A bead appears in Sai Baba’s hand, is passed round, and comes back set in gold</span></li><li><a href="sauchie-poltergeist.html">The knocking around a girl in Sauchie</a><span>Knocks and small movements follow a girl of eleven from bed to school</span></li></ul>
+</section>
+<section id="carry"><h2>From one life to another</h2>
+<p>Memories and marks that seem to belong to someone who died.</p>
+<ul class="list"><li><a href="birthmarks-of-a-wound.html">Children with a mark where a dead person was wounded</a><span>The phenomenon, compared across its cases</span></li><li><a href="haraldsson-bus-birthmarks.html">The girl who said she had made incense</a><span>A girl says she made incense and died under a big vehicle; pale marks on her chest where a man was crushed by a bus</span></li><li><a href="haraldsson-soldier-birthmark.html">The soldier and the marks below the ear</a><span>A boy’s words of a soldier’s death are printed before anyone fits them; two marks below his ear</span></li><li><a href="mills-temple-shot.html">The boy and the man shot in the temple</a><span>A boy names a radio shop whose owner was shot; marks where the bullet entered and left, and a birth date that may not fit</span></li><li><a href="stevenson-birthmarks.html">Birthmarks where another person was wounded</a><span>The series: children with a birthmark where a dead person was wounded, 49 cases with a medical document</span></li></ul>
+</section>
+</main>
+<footer class="small"><p>Each page names its sources.</p><p>A working draft. <a href="../impressum.html">Impressum</a> and <a href="../datenschutz.html">privacy notice</a> (in German). Corrections are welcome through the <a href="../contact.html">contact form</a>.</p></footer>
+</body>
+</html>
