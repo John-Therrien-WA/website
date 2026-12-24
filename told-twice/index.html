@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Told Twice</title>
+<meta name="description" content="Three collections of things that come out differently when they are measured, lived or told twice.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+
+<!-- How the lettering is worn: pigment has rough edges and flecks missing, chalk catches only the grain of the cement. -->
+<svg width="0" height="0" aria-hidden="true" class="tools">
+  <filter id="worn" x="-2%" y="-10%" width="104%" height="120%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency=".34" numOctaves="2" seed="7" result="rough"/>
+    <feDisplacementMap in="SourceGraphic" in2="rough" scale="1.3" xChannelSelector="R" yChannelSelector="G" result="edge"/>
+    <feTurbulence type="fractalNoise" baseFrequency=".12" numOctaves="4" seed="4"/>
+    <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 -9 0 0 7.5" result="flecks"/>
+    <feComposite in="edge" in2="flecks" operator="in"/>
+  </filter>
+  <filter id="worn-small" x="-2%" y="-10%" width="104%" height="120%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency=".5" numOctaves="2" seed="7" result="rough"/>
+    <feDisplacementMap in="SourceGraphic" in2="rough" scale="1" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="chalk" x="-2%" y="-10%" width="104%" height="120%" color-interpolation-filters="sRGB">
+    <feMorphology in="SourceGraphic" operator="dilate" radius=".15" result="stick"/>
+    <feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="3" seed="10" result="grain"/>
+    <feDisplacementMap in="stick" in2="grain" scale="1.15" xChannelSelector="R" yChannelSelector="G" result="edge"/>
+    <feColorMatrix in="grain" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 -4.5 0 3.5" result="bare"/>
+    <feComposite in="edge" in2="bare" operator="in" result="line"/>
+    <feGaussianBlur in="stick" stdDeviation="3"/>
+    <feComponentTransfer result="dust"><feFuncA type="linear" slope=".13"/></feComponentTransfer>
+    <feMerge><feMergeNode in="dust"/><feMergeNode in="line"/></feMerge>
+  </filter>
+  <filter id="chalk-small" x="-2%" y="-10%" width="104%" height="120%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="10" result="grain"/>
+    <feDisplacementMap in="SourceGraphic" in2="grain" scale=".9" xChannelSelector="R" yChannelSelector="G" result="edge"/>
+    <feColorMatrix in="grain" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 -4 0 3.3" result="bare"/>
+    <feComposite in="edge" in2="bare" operator="in"/>
+  </filter>
+  <symbol id="door-open" viewBox="0 0 24 24"><path d="M5 21V3h14v18M2 21h20" /><path class="leaf" d="M5 3l8 3v17l-8-2z"/><path d="M10.6 13.6v1.8"/></symbol>
+</svg>
+
+<main class="floor">
+<div class="stage">
+  <picture>
+    <source media="(min-width: 1160px)" srcset="floor-wide.webp" width="3200" height="2320">
+    <img src="floor-tall.webp" width="2130" height="5556" alt="A tiled floor seen from above. A double rainbow over red brick houses is glazed into the tiles, with the words Told Twice. A crack runs through the whole floor, and one side has slipped, so the rainbow, the roofs and the title no longer meet.">
+  </picture>
+  <div class="arcs" aria-hidden="true"></div>
+
+  <h1>Told Twice</h1>
+  <p class="intro">Three collections of things that come out differently when they are measured, lived or told twice.</p>
+
+  <nav aria-label="The three collections">
+    <ul>
+      <li class="brass" id="door-residuals"><a class="door" data-ctl="door-residuals" href="../residuals/"><span class="name">Residuals</span><svg class="sign" aria-hidden="true"><use href="#door-open"/></svg><span class="what">Places where physics does not fit together.</span></a></li>
+      <li class="pigment" id="door-phenomena"><a class="door" data-ctl="door-phenomena" href="../phenomena/"><span class="name">Phenomena</span><svg class="sign" aria-hidden="true"><use href="#door-open"/></svg><span class="what">Experiences that science does not explain well.</span></a></li>
+      <li class="chalk" id="door-nhi"><a class="door" data-ctl="door-nhi-timeline" href="../nhi-timeline/"><span class="name">NHI timeline</span><svg class="sign" aria-hidden="true"><use href="#door-open"/></svg><span class="what">Stories told about <span class="whole">non-human</span> intelligence.</span></a></li>
+    </ul>
+  </nav>
+
+  <section class="brass" aria-labelledby="q-neutron">
+    <h2 id="q-neutron">How long does a neutron live outside an atom?</h2>
+    <button class="rec a" id="neutron-a" data-ctl="record-neutron-beam" data-opens="neutron" aria-haspopup="dialog"><span class="big">887.7</span> <span class="mid">seconds<i class="more"></i></span> <span class="small">in a beam, counting decay protons</span></button>
+    <button class="rec b" id="neutron-b" data-ctl="record-neutron-bottle" data-opens="neutron" aria-haspopup="dialog"><span class="big">877.83</span> <span class="mid">seconds<i class="more"></i></span> <span class="small">in a bottle, counting surviving neutrons</span></button>
+  </section>
+
+  <section class="pigment" aria-labelledby="q-zeitoun">
+    <h2 id="q-zeitoun">The first night of the lights on the church at Zeitoun, Cairo</h2>
+    <button class="rec a" id="zeitoun-a" data-ctl="record-zeitoun-garage" data-opens="zeitoun" aria-haspopup="dialog"><span class="big">half past three</span> <span class="mid">after midnight<i class="more"></i></span> <span class="small">one of the garage men, to the priests</span></button>
+    <button class="rec b" id="zeitoun-b" data-ctl="record-zeitoun-ministry" data-opens="zeitoun" aria-haspopup="dialog"><span class="big">half past eight</span> <span class="mid">in the evening<i class="more"></i></span> <span class="small">the Tourism Ministry’s report</span></button>
+  </section>
+
+  <section class="chalk" aria-labelledby="q-holloman">
+    <h2 id="q-holloman">A landing at Holloman Air Force Base, New Mexico</h2>
+    <button class="rec a" id="holloman-a" data-ctl="record-holloman-davis" data-opens="holloman" aria-haspopup="dialog"><span class="big">“three craft”</span> <span class="mid">1964<i class="more"></i></span> <span class="small">told by Eric Davis</span></button>
+    <button class="rec b" id="holloman-b" data-ctl="record-holloman-sandler" data-opens="holloman" aria-haspopup="dialog"><span class="big">“this round thing”</span> <span class="mid">1971<i class="more"></i></span> <span class="small">told by Allan Sandler</span></button>
+  </section>
+
+  <p class="note a">The width of the crack says nothing about how far two versions lie apart.</p>
+  <p class="note b">The three kinds of record share no scale.</p>
+  <p class="note b imprint"><a data-ctl="legal" href="legal/">Impressum and privacy</a></p>
+</div>
+</main>
+
+<dialog class="panel brass" id="neutron" aria-labelledby="t-neutron">
+  <div class="slab head">
+    <h2 id="t-neutron">How long does a neutron live outside an atom?</h2>
+  </div>
+  <div class="slab first">
+    <p class="fig"><span class="big">887.7</span> <span class="mid">seconds</span></p>
+    <p>Measured at NIST, published in 2013. Neutrons fly through a detector that counts the protons their decays leave behind.</p>
+    <p class="where">Recorded in: Yue and others, <a data-ctl="source-neutron-beam" href="https://arxiv.org/abs/1309.2623v2">arXiv 1309.2623</a></p>
+  </div>
+  <div class="crack" aria-hidden="true"></div>
+  <div class="slab second">
+    <p class="fig"><span class="big">877.83</span> <span class="mid">seconds</span></p>
+    <p>Measured by the UCNtau experiment, published in 2025. Very slow neutrons are held in a magnetic trap, and those still there after a wait are counted.</p>
+    <p class="where">Recorded in: Musedinovic and others, <a data-ctl="source-neutron-bottle" href="https://par.nsf.gov/servlets/purl/10609520">Physical Review C 111, 045501</a></p>
+  </div>
+  <div class="slab foot">
+    <p>Both figures stand in Residuals, in the entry “The neutron lifetime puzzle”.</p>
+  </div>
+  <button class="close" data-ctl="close-neutron" aria-label="Close"></button>
+</dialog>
+
+<dialog class="panel pigment" id="zeitoun" aria-labelledby="t-zeitoun">
+  <div class="slab head">
+    <h2 id="t-zeitoun">The first night of the lights on the church at Zeitoun, Cairo</h2>
+  </div>
+  <div class="slab first">
+    <p class="fig"><span class="big">half past three</span> <span class="mid">after midnight</span></p>
+    <p>One man gave this hour: a driving instructor at the bus garage across the street. Three priests questioned the garage men on 23 April 1968.</p>
+    <p class="where">Recorded in: the priests’ report, 30 April 1968</p>
+  </div>
+  <div class="crack" aria-hidden="true"></div>
+  <div class="slab second">
+    <p class="fig"><span class="big">half past eight</span> <span class="mid">in the evening</span></p>
+    <p>The Tourism Ministry gave this hour. Its report names the same four garage men, but does not say who told it about the first night. The Patriarchate’s statement of 4 May and the parish priest also put it in the evening. A doctor, asked in 1981, said he came at about ten that night, after hearing the news.</p>
+    <p class="where">Recorded in: the Tourism Ministry’s report, 30 April 1968</p>
+  </div>
+  <div class="slab foot">
+    <p>The hour is not settled. There may have been two sights in one night, though no paper of 1968 read for this case says so.</p>
+    <p>Both versions stand in <a data-ctl="source-zeitoun" href="../phenomena/zeitoun-lights.html">Phenomena</a>.</p>
+  </div>
+  <button class="close" data-ctl="close-zeitoun" aria-label="Close"></button>
+</dialog>
+
+<dialog class="panel chalk" id="holloman" aria-labelledby="t-holloman">
+  <div class="slab head">
+    <h2 id="t-holloman">A landing at Holloman Air Force Base, New Mexico</h2>
+  </div>
+  <div class="slab first">
+    <p class="fig"><span class="big">“three craft”</span> <span class="mid">1964</span></p>
+    <p>Eric Davis tells it so. He dates the landing to April 1964, and tells it as what George H. W. Bush was told in his first briefing as head of the CIA.</p>
+    <p class="where">Recorded in: <a data-ctl="source-holloman-davis" href="https://www.youtube.com/watch?v=xnxasfyHtfo&amp;t=1793s">Jesse Michels’ show, 8 March 2026</a>, from 29:53</p>
+  </div>
+  <div class="crack" aria-hidden="true"></div>
+  <div class="slab second">
+    <p class="fig"><span class="big">“this round thing”</span> <span class="mid">1971</span></p>
+    <p>Allan Sandler tells it himself, about film of the landing that he was shown. The show plays a recording of him made elsewhere.</p>
+    <p class="where">Recorded in: <a data-ctl="source-holloman-sandler" href="https://www.youtube.com/watch?v=nTiFs8LudUo&amp;t=4423s">Jesse Michels’ show, 21 February 2025</a>, from 1:13:43</p>
+  </div>
+  <div class="slab foot">
+    <p>A third teller, Grant Cameron, gives three craft and 1971. So the tellers do not divide neatly. (<a data-ctl="source-holloman-cameron" href="https://www.youtube.com/watch?v=fpUa3xJN64Q&amp;t=3649s">Same show, 15 September 2026</a>, from 1:00:49.)</p>
+    <p>All three stand in the NHI timeline.</p>
+  </div>
+  <button class="close" data-ctl="close-holloman" aria-label="Close"></button>
+</dialog>
+
+<script src="page.js"></script>
+</body>
+</html>
